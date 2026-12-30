@@ -1,0 +1,8 @@
+{
+  "filename": "illuminaHumanWGDASLv4.db_1.26.0.tar.gz",
+  "maintainer": "Mark Dunning <mark.dunning@cruk.cam.ac.uk>",
+  "package": "illuminaHumanWGDASLv4.db",
+  "source_ver": "src/contrib/illuminaHumanWGDASLv4.db_1.26.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/illuminaHumanWGDASLv4.db_1.26.0.tar.gz",
+  "version": "1.26.0"
+}
